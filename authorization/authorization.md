@@ -1,7 +1,7 @@
 # Authorization
 
 TODO
- ![Authorization Overview](/authorization/authz-overview-Seite-1.svg)
+ ![Authorization Overview](authorization/authz-overview-Seite-1.svg)
 
 ## AuthRoles
 
